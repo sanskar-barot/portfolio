@@ -145,16 +145,25 @@
       updateProgress();
     }
 
-    // Active section scroll-spy
+    // Active section scroll-spy (deterministic geometry + click/history sync)
     const navLinks = Array.from(document.querySelectorAll('[data-nav-link]'));
     const sections = navLinks
       .map((link) => document.getElementById(link.dataset.navLink))
       .filter(Boolean);
+    const headerBar = document.querySelector('[data-header]');
 
-    if (sections.length && 'IntersectionObserver' in window) {
+    if (sections.length) {
+      const sectionIds = new Set(sections.map((sec) => sec.id));
+      let activeId = null;
+      let pendingId = null;
+      let pendingTimer = null;
+      let spyTicking = false;
+
       function setActive(id) {
+        if (activeId === id) return;
+        activeId = id;
         navLinks.forEach((link) => {
-          if (link.dataset.navLink === id) {
+          if (id && link.dataset.navLink === id) {
             link.setAttribute('aria-current', 'location');
           } else {
             link.removeAttribute('aria-current');
@@ -162,19 +171,148 @@
         });
       }
 
-      const spy = new IntersectionObserver(
-        (entries) => {
-          const visible = entries
-            .filter((e) => e.isIntersecting)
-            .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-          if (visible.length > 0) {
-            setActive(visible[0].target.id);
-          }
-        },
-        { rootMargin: '-18% 0px -65% 0px', threshold: [0, 0.15, 0.4] }
-      );
+      function clearPending() {
+        pendingId = null;
+        if (pendingTimer !== null) {
+          window.clearTimeout(pendingTimer);
+          pendingTimer = null;
+        }
+      }
 
-      sections.forEach((sec) => spy.observe(sec));
+      function resolveSectionFromHash(rawHash) {
+        const hash = (rawHash || '').replace(/^#/, '');
+        if (!hash || hash === 'top') return null;
+        if (sectionIds.has(hash)) return hash;
+        const target = document.getElementById(hash);
+        if (!target) return null;
+        const parentSection = target.closest('section[id]');
+        if (parentSection && sectionIds.has(parentSection.id)) {
+          return parentSection.id;
+        }
+        return null;
+      }
+
+      function lockPendingTarget(id) {
+        clearPending();
+        pendingId = id === null ? '__top__' : id;
+        setActive(id);
+        pendingTimer = window.setTimeout(() => {
+          clearPending();
+          updateActiveFromScroll();
+        }, 2400);
+      }
+
+      function getTriggerOffset() {
+        if (!headerBar) return 96;
+        const bottom = headerBar.getBoundingClientRect().bottom;
+        return Math.max(bottom, 0) + 32;
+      }
+
+      function updateActiveFromScroll() {
+        spyTicking = false;
+        if (pendingId !== null) return;
+
+        // Clear highlight when near the top of the hero
+        if (window.scrollY < 40) {
+          setActive(null);
+          return;
+        }
+
+        // At the very bottom of the page, activate the last section
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        if (maxScroll > 0 && window.scrollY >= maxScroll - 2) {
+          setActive(sections[sections.length - 1].id);
+          return;
+        }
+
+        const triggerY = getTriggerOffset();
+        let current = null;
+        for (let i = 0; i < sections.length; i += 1) {
+          if (sections[i].getBoundingClientRect().top <= triggerY) {
+            current = sections[i].id;
+          } else {
+            break;
+          }
+        }
+        setActive(current);
+      }
+
+      function scheduleSpyUpdate() {
+        if (!spyTicking) {
+          spyTicking = true;
+          window.requestAnimationFrame(updateActiveFromScroll);
+        }
+      }
+
+      // Immediate feedback for all in-page hash anchors (nav, mobile, hero/footer, sub-nav, inline links)
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', () => {
+          const href = anchor.getAttribute('href') || '';
+          const hash = href.slice(1);
+          if (!hash || hash === 'top') {
+            lockPendingTarget(null);
+            return;
+          }
+          const resolved = resolveSectionFromHash(hash);
+          if (resolved !== null) {
+            lockPendingTarget(resolved);
+          }
+        });
+      });
+
+      // Release programmatic scroll lock on manual user scroll or scrollend
+      ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach((evt) => {
+        window.addEventListener(
+          evt,
+          () => {
+            if (pendingId !== null) {
+              clearPending();
+              scheduleSpyUpdate();
+            }
+          },
+          { passive: true }
+        );
+      });
+
+      if ('onscrollend' in window) {
+        window.addEventListener(
+          'scrollend',
+          () => {
+            clearPending();
+            updateActiveFromScroll();
+          },
+          { passive: true }
+        );
+      }
+
+      window.addEventListener('scroll', scheduleSpyUpdate, { passive: true });
+      window.addEventListener('resize', scheduleSpyUpdate, { passive: true });
+
+      function syncFromLocationHash() {
+        const hash = window.location.hash;
+        if (!hash || hash === '#top') {
+          lockPendingTarget(null);
+          return;
+        }
+        const resolved = resolveSectionFromHash(hash);
+        if (resolved !== null) {
+          lockPendingTarget(resolved);
+        } else {
+          clearPending();
+          updateActiveFromScroll();
+        }
+      }
+
+      window.addEventListener('hashchange', syncFromLocationHash);
+      window.addEventListener('popstate', syncFromLocationHash);
+
+      // Initial state on page load
+      if (window.location.hash && window.location.hash !== '#top') {
+        const initial = resolveSectionFromHash(window.location.hash);
+        setActive(initial);
+      } else {
+        updateActiveFromScroll();
+      }
     }
   }
 

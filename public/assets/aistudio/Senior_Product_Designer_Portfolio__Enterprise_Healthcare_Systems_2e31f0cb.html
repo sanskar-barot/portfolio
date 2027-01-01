@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Senior Product Designer Portfolio: Enterprise Healthcare Systems</title>
+<meta name="claude:search" content="Portfolio of a senior product designer with three case studies from a global pediatric oncology collaboration platform: a community-first redesign, a token-driven design system, and a learning management system built from scratch. Includes a live token demo and sanitised diagrams. Also known as a UX design portfolio for enterprise SaaS.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8fb;--surface:#fff;--ink:#0e1a2b;--mute:#4b5a70;--line:#dbe2ec;--brand:#03518b;--brand-ink:#fff;--soft:#e6f1fa;--glow:#0c91ea;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--surface:#121c2f;--ink:#eef3fa;--mute:#a4b3c8;--line:#26344d;--brand:#5bb6f5;--brand-ink:#06121f;--soft:#14304b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1220;--surface:#121c2f;--ink:#eef3fa;--mute:#a4b3c8;--line:#26344d;--brand:#5bb6f5;--brand-ink:#06121f;--soft:#14304b;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--glow);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+nav a{text-decoration:none;color:var(--mute);font-weight:600;font-size:15px}
+nav a:hover{color:var(--ink)}
+nav b{margin-right:auto;font-weight:900;color:var(--ink)}
+h1{font-size:clamp(2.3rem,6.4vw,4.6rem);line-height:1.04;font-weight:900;letter-spacing:-.025em;margin:0 0 22px;max-width:15ch}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;font-weight:800;letter-spacing:-.015em;margin:0 0 14px}
+h3{font-size:1.15rem;margin:0 0 6px;font-weight:800}
+p{margin:0 0 14px;max-width:68ch}
+.hero{padding:72px 0 48px}
+.lede{font-size:1.25rem;color:var(--mute);max-width:56ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:40px;border-top:2px solid var(--ink)}
+.facts div{padding:16px 18px 6px 0}
+.facts strong{display:block;font-size:1.9rem;font-weight:900;line-height:1.1}
+.facts span{color:var(--mute);font-size:.95rem}
+.note{border-left:4px solid var(--brand);background:var(--soft);padding:12px 16px;border-radius:0 8px 8px 0;font-size:.95rem;margin:30px 0 0;max-width:68ch}
+section.case{padding:72px 0 40px;border-top:1px solid var(--line)}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px 28px;margin:22px 0 34px;padding:16px 0;border-block:1px solid var(--line)}
+.meta dt{font-weight:800;font-size:.9rem}.meta dd{margin:0;color:var(--mute);font-size:.95rem}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px}
+.decision{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.decision p{font-size:.97rem;color:var(--mute);margin:0 0 8px}
+.decision em{font-style:normal;font-weight:800;color:var(--ink)}
+figure{margin:30px 0;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;overflow-x:auto}
+figcaption{font-size:.88rem;color:var(--mute);margin-top:14px;max-width:70ch}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px;min-width:560px}
+.ba h4{margin:0 0 10px;font-size:1rem}
+.box{border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.9rem;margin-bottom:8px;background:var(--bg)}
+.box.hot{border-color:var(--brand);background:var(--soft);font-weight:700}
+.box.dim{opacity:.62;border-style:dashed}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row .box{margin:0}
+.layers{display:grid;gap:8px;min-width:520px}
+.layer{display:grid;grid-template-columns:190px 1fr;gap:16px;align-items:center;padding:12px 16px;border-radius:10px;border:1.5px solid var(--line)}
+.layer b{font-weight:800}.layer span{font-size:.92rem;color:var(--mute)}
+.layer:nth-child(1){margin-inline:0}.layer:nth-child(2){margin-inline:14px}.layer:nth-child(3){margin-inline:28px}.layer:nth-child(4){margin-inline:42px}.layer:nth-child(5){margin-inline:56px}.layer:nth-child(6){margin-inline:70px;border-color:var(--brand);background:var(--soft)}
+.demo{--p500:#0c91ea;--sem-primary:var(--p500);--sem-hover:color-mix(in srgb,var(--p500) 78%,#000);--sem-active:color-mix(in srgb,var(--p500) 58%,#000);--sem-outline:color-mix(in srgb,var(--p500) 12%,#fff)}
+.demo .ctl{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:18px;font-weight:600}
+.demo input{width:min(320px,100%);accent-color:var(--brand)}
+.mx{display:grid;grid-template-columns:90px repeat(4,1fr);gap:10px;align-items:center;min-width:560px;font-size:.88rem;color:var(--mute)}
+.btn{font:700 14px Nunito,system-ui,sans-serif;border-radius:8px;padding:9px 16px;border:1.5px solid transparent;cursor:default;white-space:nowrap}
+.btn.p{background:var(--sem-primary);color:#fff}.btn.p.h{background:var(--sem-hover)}.btn.p.a{background:var(--sem-active)}.btn.p.d{background:#d1d5db;color:#6b7280}
+.btn.o{background:var(--sem-outline);color:var(--sem-active);border-color:var(--sem-primary)}.btn.o.h{border-color:var(--sem-hover)}.btn.o.a{border-color:var(--sem-active)}.btn.o.d{background:#eef0f3;color:#9aa1ad;border-color:#d1d5db}
+.btn.g{background:none;color:var(--sem-active)}.btn.g.h{background:var(--sem-outline)}.btn.g.a{background:var(--sem-outline);color:var(--sem-active)}.btn.g.d{color:#9aa1ad}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.chip{background:var(--soft);border:1.5px solid var(--brand);color:var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;font-size:.92rem}
+.arr{color:var(--mute)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:800;background:var(--soft)}
+.out{background:var(--ink);color:var(--bg);border-radius:16px;padding:26px 28px;margin:30px 0}
+.out h3{color:inherit}.out ul{margin:8px 0 0;padding-left:20px}.out li{margin-bottom:6px}
+.refl{font-size:1.2rem;font-weight:600;max-width:60ch;border-left:4px solid var(--brand);padding-left:18px;margin:34px 0 0}
+.tl{list-style:none;margin:28px 0 0;padding:0 0 0 22px;border-left:3px solid var(--line)}
+.tl li{position:relative;margin-bottom:34px}
+.tl li::before{content:"";position:absolute;left:-31px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--brand);border:3px solid var(--bg)}
+.tl .when{font-weight:700;color:var(--mute);font-size:.92rem;margin:0 0 4px}
+.tl ul{margin:8px 0 0;padding-left:20px;max-width:70ch}.tl li li{margin-bottom:6px;position:static}.tl li li::before{display:none}
+.sub{font-size:1.6rem;margin:52px 0 2px;font-weight:900;letter-spacing:-.01em;line-height:1.2}
+.tag{color:var(--brand);font-weight:800;margin:0 0 6px}
+.uf{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;max-width:300px}
+.uf .lbl{font-weight:800;font-size:.9rem;margin-bottom:6px}
+.fld{display:flex;justify-content:space-between;align-items:center;border:1.5px solid var(--brand);border-radius:10px;padding:10px 12px;background:var(--surface);font-weight:700}
+.unit{background:var(--soft);border-radius:6px;padding:2px 10px;font-size:.9rem}
+.menu{list-style:none;margin:6px 0 0;padding:6px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:.92rem}
+.menu li{padding:6px 10px;border-radius:6px}.menu .on{background:var(--soft);font-weight:800}
+.neu{background:#e4e9f1;border-radius:20px;padding:26px;color:#2c3a55;overflow-x:auto}
+.nrow{display:flex;gap:22px;flex-wrap:wrap;align-items:stretch}
+.neu .raise,.neu .press{border-radius:18px;padding:18px 22px;display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;min-width:130px;background:#e4e9f1}
+.neu .raise{box-shadow:7px 7px 15px #c1c8d4,-7px -7px 15px #fff}
+.neu .press{box-shadow:inset 6px 6px 12px #c1c8d4,inset -6px -6px 12px #fff}
+.neu small{color:#5a6a85;font-size:.8rem}
+.tog{width:52px;height:28px;border-radius:14px;box-shadow:inset 4px 4px 8px #c1c8d4,inset -4px -4px 8px #fff;position:relative;display:block}
+.tog i{position:absolute;right:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#4a6fa5;box-shadow:2px 2px 5px #9aa6ba}
+.phs{display:flex;gap:26px;overflow-x:auto;padding:6px 4px 14px}
+.ph{flex:0 0 250px;height:520px;background:#e9ecf5;border-radius:28px;border:1px solid #cfd5e4;padding:14px 14px 0;color:#1f4a8f;font:600 11px/1.3 Nunito,system-ui,sans-serif;position:relative;overflow:hidden;box-shadow:8px 8px 20px rgba(0,0,0,.14)}
+.ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(rgba(233,236,245,0),#e9ecf5)}
+.ph .st{display:flex;justify-content:space-between;color:#44516d;font-size:10px;margin-bottom:10px}
+.ph .r{background:#e9ecf5;border-radius:14px;box-shadow:4px 4px 9px #c6cce0,-4px -4px 9px #fff;padding:8px 10px}
+.ph .pr{box-shadow:inset 3px 3px 6px #c6cce0,inset -3px -3px 6px #fff;border-radius:10px;padding:6px 8px}
+.ph h5{margin:12px 0 7px;font-size:13px;font-weight:800;color:#1f56a5}
+.ph small{display:block;color:#6b7794;font-weight:600;font-size:9px}
+.ph b{font-weight:800}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center}
+.rowb{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mini{background:#e9ecf5;border-radius:8px;box-shadow:2px 2px 5px #c6cce0,-2px -2px 5px #fff;padding:3px 8px;font-size:9px;font-weight:800;color:#1f56a5}
+.cta{font-size:19px;font-weight:900;line-height:1.15;color:#1f56a5}
+.ln{height:5px;border-radius:3px;background:#c8cfe4;margin:5px 0}
+.shot{min-width:640px;border:1px solid #cfd6e3;border-radius:10px;overflow:hidden;background:#fff;color:#1d2b3f;font:500 11px/1.45 Nunito,Arial,sans-serif;pointer-events:none}
+.shot .ic{width:9px;height:11px;fill:currentColor;vertical-align:-1px;margin-right:3px}
+.shot h6{margin:0;font-size:12px;font-weight:700}
+.n2h{background:#00508f;color:#fff;display:flex;align-items:center;gap:12px;padding:8px 14px}
+.n2h .lg{background:#0b3e6b;border-radius:8px;padding:4px 10px;font-weight:800}
+.n2h .tb{padding:6px 12px;border-radius:8px;color:#d6e6f5}
+.n2h .tb.sel{background:#fff;color:#00508f;font-weight:800}
+.n2h .sp{flex:1}.n2h .dot{width:15px;height:15px;border-radius:50%;background:rgba(255,255,255,.4)}
+.n2h .usr{background:#0b3e6b;border-radius:20px;padding:3px 12px 3px 3px;display:flex;gap:7px;align-items:center}
+.n2h .usr i{width:20px;height:20px;border-radius:50%;background:#fff;border:2px solid #e8b923}
+.n2b{display:grid;grid-template-columns:170px 1fr}
+.n2s{background:#f3f5fb;padding:12px}
+.n2s h6{font-size:15px;font-weight:800;color:#00508f;margin-bottom:6px}
+.shot .trd{display:flex;gap:8px;margin:10px 0;align-items:center}
+.shot .trd i{flex:0 0 26px;height:26px;border-radius:7px;background:#00508f;color:#fff;font-style:normal;font-weight:800;font-size:9px;display:grid;place-items:center}
+.shot .trd small{display:block;color:#7a869a;font-size:9px}
+.n2m{padding:14px 16px}
+.n2m .big{font-size:21px;font-weight:800;color:#00508f}
+.n2m .sec{font-weight:800;margin:6px 0 10px;font-size:13px}
+.shot .cg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.shot .c2{border:1px solid #dfe3ec;border-radius:10px;padding:8px 10px;box-shadow:0 2px 6px rgba(0,0,0,.09);min-height:92px}
+.shot .c2 .top{display:flex;justify-content:space-between;font-size:9px;font-weight:700;color:#5a6679}
+.shot .c2 h6{margin:6px 0 3px;font-size:12px;font-weight:600;color:#1f4f87}
+.shot .c2 p{margin:0;color:#3a475c;font-size:10px}
+.shot .bd i{display:inline-grid;place-items:center;font-style:normal;margin-left:3px}
+.shot .nb{width:13px;height:13px;border-radius:50%;background:#9aa1ad;color:#fff;font-size:7px}
+.shot .bk{width:14px;height:17px;background:#00508f;color:#f0b25a;font-size:10px;border-radius:2px 2px 0 0}
+.n1h{background:#111;color:#fff;display:flex;align-items:center;gap:16px;padding:8px 14px;font-size:9.5px;letter-spacing:.07em}
+.n1h .lg{font-size:22px;font-weight:300;letter-spacing:.02em;margin-right:6px;font-family:Arial,sans-serif}
+.n1h .sel{text-decoration:underline}.n1h .sp{flex:1}
+.n1h .pill{background:#f1f1f1;color:#555;border-radius:12px;padding:3px 14px;font-size:8px}
+.n1b{display:grid;grid-template-columns:1fr 250px;gap:22px;padding:12px 14px}
+.shot .srch{border:1px solid #ccc;padding:7px 8px;color:#777;margin-bottom:10px}
+.n1t{font-size:18px;font-weight:400;margin:8px 0;font-family:"Arial Narrow",Arial,sans-serif}
+.shot .c1{border:1px solid #d9d9d9;padding:8px 10px;min-height:70px}
+.shot .c1 .ttl{font-size:14px;display:flex;justify-content:space-between;align-items:flex-start}
+.shot .c1 p{margin:8px 0 0;color:#444;font-size:9.5px}
+.shot .c1 .tg{width:14px;height:13px;background:#e9e9e9;display:grid;place-items:center;color:#333}
+.shot .g2c{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.shot .btns{display:flex;gap:6px;margin-bottom:10px}.shot .btns span{background:#e4e7ea;padding:7px 8px;font-size:8px;letter-spacing:.08em;flex:1;text-align:center}
+.shot .info{background:#e3dcf3;padding:10px;font-size:10px;color:#3b3558}
+.shot .tags{display:flex;flex-wrap:wrap;gap:4px}.shot .tags span{background:#7b4bc4;color:#fff;padding:2px 6px;font-size:8px}
+.shot .vid{display:flex;gap:10px;align-items:center;margin:8px 0;font-size:10px}.shot .vid i{flex:0 0 46px;height:30px;background:#3d8fe6;border-radius:5px}
+.lmh{display:grid;grid-template-columns:1fr 210px;gap:22px;padding:16px;background:#eaf2fb}
+.shot .chp{display:inline-block;background:#fff;border:1px solid #bcd0e6;border-radius:12px;padding:1px 9px;font-size:9px;font-weight:700;color:#00508f}
+.lmh .big{font-size:20px;font-weight:800;color:#0e2d52;margin:6px 0 4px}
+.lmh p{font-size:10.5px;margin:0 0 10px;color:#33445c}
+.shot .pres{display:flex;gap:14px;align-items:center}.shot .pres span{display:flex;gap:6px;align-items:center;font-weight:700}
+.shot .pres i{width:22px;height:22px;border-radius:50%;background:#7aa2d6}.shot .pres small{display:block;font-weight:500;color:#6b7a91;font-size:9px}
+.shot .enr{background:#fff;border:1px solid #d3deec;border-radius:10px;padding:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.shot .enr div{font-size:10px;color:#4a5a72;margin:4px 0}
+.shot .eb{display:block;text-align:center;background:#00508f;color:#fff;font-weight:800;padding:8px;border-radius:8px;margin-top:10px}
+.lmb{display:grid;grid-template-columns:1fr 200px;gap:22px;padding:14px 16px}
+.lmb h6,.wk h6{font-size:12px;font-weight:800;color:#0e2d52;margin:0 0 6px}
+.shot ul.ob{margin:0 0 12px;padding-left:16px;font-size:10.5px}
+.shot .mod{display:flex;justify-content:space-between;border:1px solid #dfe5ee;border-radius:8px;padding:7px 10px;margin-bottom:6px;font-weight:700}
+.shot .mod small{color:#6b7a91;font-weight:500}
+.shot .ann{border-left:3px solid #00508f;background:#f3f7fc;padding:6px 9px;margin-bottom:8px;font-size:10px}
+.shot .ann small{display:block;color:#6b7a91}
+.wkt{display:flex;align-items:center;gap:12px;background:#0e2d52;color:#fff;padding:9px 14px;font-weight:700}
+.shot .pbar{flex:1;max-width:220px;height:6px;border-radius:3px;background:rgba(255,255,255,.25);overflow:hidden}.shot .pbar i{display:block;width:42%;height:100%;background:#5bc0f8}
+.wk{display:grid;grid-template-columns:190px 1fr}
+.wk .side{background:#f3f6fb;padding:12px;border-right:1px solid #e1e7f0}
+.wk .ls{padding:5px 6px;border-radius:6px;font-size:10px;display:flex;gap:6px}
+.wk .ls.done{color:#2e7d4f}.wk .ls.cur{background:#dcebfa;font-weight:800;color:#00508f}
+.wk .main{padding:14px}
+.shot .vid2{aspect-ratio:16/7;border-radius:10px;background:linear-gradient(135deg,#17406e,#0b1f38);display:grid;place-items:center}
+.shot .vid2 b{width:0;height:0;border-left:22px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent}
+.shot .tabs{display:flex;gap:16px;margin:12px 0 8px;font-weight:700;color:#6b7a91;border-bottom:1px solid #e1e7f0}.shot .tabs span{padding-bottom:6px}.shot .tabs .sel{color:#00508f;border-bottom:2px solid #00508f}
+.shot .res{display:flex;justify-content:space-between;border:1px solid #dfe5ee;border-radius:8px;padding:6px 10px;margin-bottom:6px;font-size:10px}
+.qr{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;background:#fff;color:#1d2b3f;border:1px solid #cfd6e3;border-radius:12px;padding:16px;font:600 12px/1.4 Nunito,Arial,sans-serif;max-width:520px}
+.qr .sc{font-size:11px;color:#4a5a72}.qr .sc b{font-size:15px;color:#0e2d52}
+.sp2{display:grid;grid-template-columns:1fr 1fr;min-width:520px;border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
+.sp2>div{padding:18px 20px}.sp2>div:first-child{background:var(--soft)}.sp2 h4{margin:0 0 8px;font-size:1.05rem}
+.sp2 ul{margin:0;padding-left:18px;font-size:.95rem}.sp2 li{margin-bottom:5px}
+.mns{display:flex;gap:22px;overflow-x:auto;padding:4px 2px 12px}
+.mn{flex:0 0 220px;height:400px;border-radius:26px;background:#f3f6f1;border:1px solid #d3ddd0;padding:18px 16px;color:#2f3e34;font:600 12px/1.4 Nunito,system-ui,sans-serif;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.mn .stp{display:flex;gap:5px;margin-bottom:18px}.mn .stp i{flex:1;height:4px;border-radius:2px;background:#d3ddd0}.mn .stp i.on{background:#6b8f71}
+.mn h5{margin:0 0 14px;font-size:17px;line-height:1.25;font-weight:800}
+.mn .opt{border:1.5px solid #cfdacb;border-radius:14px;padding:10px 12px;margin-bottom:8px;background:#fff}.mn .opt.sel{border-color:#6b8f71;background:#e3eee1;font-weight:800}
+.mn .go{margin-top:14px;background:#6b8f71;color:#fff;text-align:center;border-radius:14px;padding:10px;font-weight:800}
+.mn small{display:block;color:#6b7d6f;font-weight:600}
+.launch{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:var(--ink);color:var(--bg);border-radius:16px;padding:22px 26px;margin:28px 0}
+.launch p{margin:0;max-width:46ch}.launch a{background:var(--bg);color:var(--ink);font-weight:800;text-decoration:none;padding:11px 20px;border-radius:10px}
+.mm{flex:0 0 236px;height:520px;border-radius:34px;position:relative;overflow:hidden;padding:14px 14px 0;color:#1f2233;font:600 11px/1.4 Nunito,system-ui,sans-serif;box-shadow:0 10px 26px rgba(80,60,160,.22);border:1px solid rgba(120,100,200,.2);background:linear-gradient(#f6f1ff,#faf7f4 45%)}
+.mm .isl{position:absolute;left:50%;top:8px;width:78px;height:20px;border-radius:12px;background:#000;transform:translateX(-50%)}
+.mm .stt{display:flex;justify-content:space-between;font-size:9px;font-weight:700;padding:2px 6px 0}
+.mm .tg2{width:14px;height:8px;border-radius:5px;background:#9aa0b4;opacity:.7}
+.mm.sp{background:linear-gradient(160deg,#7b6bff,#a89bff 70%,#b9aeff);color:#fff}
+.mm .ctr{position:absolute;left:0;right:0;top:44%;transform:translateY(-50%);text-align:center}
+.mm .ico{width:62px;height:62px;border-radius:18px;background:rgba(255,255,255,.28);margin:0 auto 12px;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.mm .nm{font-size:25px;font-weight:900;letter-spacing:-.01em}.mm .sb{font-size:8.5px;letter-spacing:.14em;opacity:.85;margin-top:4px;font-weight:600}
+.mm .dts{position:absolute;left:0;right:0;bottom:14px;display:flex;gap:5px;justify-content:center}
+.mm .dts i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.45)}.mm .dts i.on{background:#fff}
+.mm .dts.dk i{background:#d8d2f3}.mm .dts.dk i.on{background:#7c5cfc}.mm .dts i.w{width:16px;border-radius:3px}
+.mm .chipf{position:absolute;display:flex;align-items:center;gap:6px;background:#fff;border-radius:14px;padding:5px 10px 5px 6px;font-size:10px;font-weight:800;box-shadow:0 3px 10px rgba(120,100,200,.18);z-index:2;position:relative}
+.mm .wl .chipf,.mm.wl .chipf{position:absolute}
+.mm .ci{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:10px}
+.mm .hd{font-size:22px;font-weight:900;line-height:1.15;letter-spacing:-.01em}.mm .hd b{color:#7c5cfc;font-weight:900}
+.mm .bp{font-size:10px;color:#6b7080;font-weight:500;margin:8px 0 12px}
+.mm .cta2{background:linear-gradient(90deg,#7c5cfc,#9a85ff);color:#fff;text-align:center;border-radius:14px;padding:11px;font-weight:800;font-size:12px;box-shadow:0 6px 14px rgba(124,92,252,.35)}
+.mm .fn{text-align:center;font-size:8.5px;color:#8a8fa0;margin-top:8px;font-weight:500}
+.mm .why{display:inline-block;margin-top:12px;background:#ece8ff;color:#7c5cfc;border-radius:10px;padding:3px 9px;font-size:9px;font-weight:800}
+.mm .fc{display:flex;gap:9px;background:#fff;border-radius:14px;padding:8px 9px;margin-bottom:7px;box-shadow:0 2px 8px rgba(120,100,200,.1)}
+.mm .fc i{flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;font-style:normal;font-size:14px}
+.mm .fc b{display:block;font-size:11px;font-weight:800}.mm .fc span{display:block;font-size:8.5px;color:#6b7080;font-weight:500;line-height:1.35}
+footer{padding:60px 0 80px;border-top:1px solid var(--line);color:var(--mute)}
+footer strong{color:var(--ink)}
+@media (max-width:640px){.hero{padding-top:44px}.layer{grid-template-columns:1fr}.layer:nth-child(n){margin-inline:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Sanskar Barot</b><a href="#networks">Networks redesign</a><a href="#system">Design system</a><a href="#lms">Learning platform</a><a href="#more">More work</a><a href="#mindnest">AI workflow</a><a href="#career">Career</a><a href="#about">Approach</a></div></nav>
+
+<header class="wrap hero">
+<p class="lede" style="margin:0 0 12px;font-weight:800;color:var(--ink)">Sanskar Barot, Senior Product Designer</p>
+<h1>I design the systems behind complex products.</h1>
+<p class="lede">Seven years of shipping live products at global scale. At Resonance I was the sole product designer on a pediatric oncology platform: I redesigned how it works, built the design system under it, and designed a learning platform from scratch.</p>
+<div class="facts">
+<div><strong>50+ countries</strong><span>where Networks 2.0 is used in production</span></div>
+<div><strong>5,000+</strong><span>healthcare professionals served</span></div>
+<div><strong>75+ components</strong><span>in a token-driven library I built</span></div>
+<div><strong>0 to 1</strong><span>a full LMS, designed and specified end to end</span></div>
+<div><strong>150+ releases</strong><span>design QA led across release cycles</span></div>
+<div><strong>280+ sites</strong><span>clinical research platform I helped redesign</span></div>
+</div>
+<p class="note">Resonance is a healthcare company, and this work is confidential. Every visual below is a redrawn diagram using fictional data, not a production screen. I can walk through the real files live in an interview.</p>
+</header>
+
+<main>
+<section class="case" id="networks"><div class="wrap">
+<h2>Networks 2.0: from a repository to a collaboration product</h2>
+<p class="lede">A feature-rich platform had grown for years without a plan. I redesigned its navigation, interaction model and visual language without breaking a live product.</p>
+<dl class="meta">
+<div><dt>My role</dt><dd>Sole product designer, from strategy to production QA</dd></div>
+<div><dt>Users</dt><dd>Clinicians, researchers, nurses, administrators</dd></div>
+<div><dt>Constraint</dt><dd>Live users, legacy roles and permissions, incremental engineering delivery</dd></div>
+</dl>
+<h3>The problem</h3>
+<p>Networks had website-style navigation, weak community discovery and a dense hierarchy. Administrative tools competed with the tasks clinicians came for, so a doctor looking for a community felt like a database administrator.</p>
+<h3>How I worked</h3>
+<p>I started with product discovery rather than screens: audits of navigation, content types and dead ends; workflow analysis of joining communities, finding content, sharing and managing members; and sessions with product and engineering to separate core behaviour from accumulated debt. Only then did I restructure the information architecture.</p>
+
+<div class="grid2" style="margin-top:26px">
+<div class="decision"><h3>Community first</h3><p><em>Decision:</em> replace deeply nested navigation with contextual tabs centred on the community, with Join, Share and Manage surfaced there.</p><p><em>Why:</em> most users spend their time inside communities, so the primary tasks should cost the fewest clicks.</p></div>
+<div class="decision"><h3>Admin gets its own place</h3><p><em>Decision:</em> give administration a dedicated, clearly labeled area, separate from discovery and participation.</p><p><em>Why:</em> participation and discovery stay primary, while admins keep a dependable home for their tools.</p></div>
+<div class="decision"><h3>Patterns before pages</h3><p><em>Decision:</em> define cards, lists, empty states and action placement once, then reuse them across discovery, media and management.</p><p><em>Why:</em> a platform with thousands of communities has to hold up on every screen, not only the showcase ones.</p></div>
+<div class="decision"><h3>Plain language</h3><p><em>Decision:</em> rewrite technical UI copy and clarify the confusing difference between groups and networks.</p><p><em>Why:</em> clinicians shouldn’t need developer vocabulary to understand visibility and management.</p></div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lk" viewBox="0 0 10 12"><rect y="5" width="10" height="7" rx="1.5" fill="currentColor"/><path d="M2.5 5V3.5a2.5 2.5 0 015 0V5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol><symbol id="ul" viewBox="0 0 10 12"><rect y="5" width="10" height="7" rx="1.5" fill="currentColor"/><path d="M2.5 5V3.5a2.5 2.5 0 014.6-1.2" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol></svg>
+<p class="tag" style="margin-top:34px">Before: Networks 1.0</p>
+<figure aria-label="Networks 1.0 home screen, recreated"><div class="shot" role="img" aria-label="Networks 1.0 home with search, managed networks, tags and videos">
+<div class="n1h"><span class="lg">resonance</span><span>ABOUT</span><span>MEDIA</span><span class="sel">NETWORKS</span><span>PATIENT CENTER</span><span>CONTACT</span><span class="sp"></span><span class="pill">ENGLISH</span><span class="pill">■</span><span class="pill">●</span></div>
+<div class="n1b"><div>
+<div class="srch">Search Networks</div>
+<div class="n1t">My Managed Networks</div>
+<div class="g2c">
+<div class="c1"><div class="ttl"><span>★ Private documents</span><span class="tg"><svg class="ic"><use href="#lk"/></svg></span></div><p>Purpose: Share large documents among team members</p></div>
+<div class="c1"><div class="ttl"><span>★ Test Space</span><span class="tg"><svg class="ic"><use href="#ul"/></svg></span></div><p>Purpose: A sandbox created to try features without notifying people.</p></div>
+<div class="c1"><div class="ttl"><span>☆ Staff Planning</span><span class="tg"><svg class="ic"><use href="#lk"/></svg></span></div><p>Purpose: Organise meetings for the internal team.</p></div></div>
+<div class="n1t">My Networks</div>
+<div class="g2c">
+<div class="c1"><div class="ttl"><span>★ Regional Hematology Network</span><span class="tg"><svg class="ic"><use href="#ul"/></svg></span></div><p>Purpose: Improve care and outcomes through collaboration and research.</p></div>
+<div class="c1"><div class="ttl"><span>★ Regional Oncology Association</span><span class="tg"><svg class="ic"><use href="#ul"/></svg></span></div></div></div>
+</div>
+<div><div class="btns"><span>NETWORK STATISTICS</span><span>+ CREATE NETWORK</span></div>
+<div class="info"><b>What are Networks?</b><br>Networks lets you create an online place to share content (documents, meetings, webinars and recordings) with your colleagues securely.</div>
+<div class="n1t" style="margin-top:14px">Popular Tags</div>
+<div class="tags"><span>#hematology</span><span>#pediatrics</span><span>#research</span><span>#surgery</span><span>#nursing</span><span>#supportive-care</span><span>#clinical-trials</span></div>
+<div class="n1t" style="margin-top:14px">Recently added videos</div>
+<div class="vid"><i></i><span>Annual Briefing Book</span></div><div class="vid"><i></i><span>Webinar: Advances in care coordination</span></div>
+</div></div></div>
+<figcaption>Networks 1.0 home, recreated in HTML and CSS with fictional communities and text.</figcaption></figure>
+
+<p class="tag">After: Networks 2.0</p>
+<figure aria-label="Networks 2.0 home screen, recreated"><div class="shot" role="img" aria-label="Networks 2.0 home with trending sidebar and network cards">
+<div class="n2h"><span class="lg">Networks</span><span class="tb sel">Home</span><span class="tb">Media</span><span class="tb">Admin</span><span class="tb">Profile</span><span class="tb">Messages</span><span class="sp"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="usr"><i></i>Alex Morgan</span></div>
+<div class="n2b"><div class="n2s"><h6>Trending</h6>
+<div class="trd"><i>RH</i><span>Regional Hematology Network<small>1,240 users accessed in 30 days</small></span></div>
+<div class="trd"><i>PC</i><span>Pediatric Care Forum<small>980 users accessed in 30 days</small></span></div>
+<div class="trd"><i>CR</i><span>Clinical Research Circle<small>640 users accessed in 30 days</small></span></div>
+<div class="trd"><i>RT</i><span>Rare Tumor Collaborative<small>410 users accessed in 30 days</small></span></div>
+<div class="trd"><i>TW</i><span>Team Workspace<small>270 users accessed in 30 days</small></span></div></div>
+<div class="n2m"><div class="big">Networks</div><div class="sec">Networks you manage</div>
+<div class="cg">
+<div class="c2"><div class="top"><span><svg class="ic"><use href="#lk"/></svg>Private access</span><span class="bd"><i class="bk">★</i></span></div><h6>Team Workspace</h6><p>Share documents and plan meetings with the internal team.</p></div>
+<div class="c2"><div class="top"><span><svg class="ic"><use href="#ul"/></svg>Public access</span><span class="bd"><i class="nb">5+</i><i class="bk">★</i></span></div><h6>Regional Hematology Network</h6><p>Improve care and outcomes through collaboration and research.</p></div>
+<div class="c2"><div class="top"><span><svg class="ic"><use href="#ul"/></svg>Public access</span><span class="bd"><i class="nb">5+</i><i class="bk">★</i></span></div><h6>Pediatric Care Forum</h6><p>A shared space for clinicians to discuss day-to-day care.</p></div>
+<div class="c2"><div class="top"><span><svg class="ic"><use href="#ul"/></svg>Public access</span><span class="bd"><i class="nb">5</i><i class="bk">★</i></span></div><h6>Clinical Research Circle</h6><p>Share protocols and findings with research partners.</p></div>
+<div class="c2"><div class="top"><span><svg class="ic"><use href="#lk"/></svg>Private access</span><span class="bd"><i class="nb">5</i><i class="bk">★</i></span></div><h6>Test Space</h6><p>A sandbox to try features without notifying people.</p></div>
+<div class="c2"><div class="top"><span><svg class="ic"><use href="#lk"/></svg>Private access</span><span class="bd"><i class="nb">5+</i><i class="bk">★</i></span></div><h6>Staff Planning</h6><p>Organise meetings for the internal team.</p></div>
+</div></div></div></div>
+<figcaption>Networks 2.0 home, recreated with fictional communities and numbers. What changed on this screen: access state sits at the top of every card, bookmark and unread badges make status visible at a glance, a Trending rail shows where activity is, and the navigation is reorganised into Home, Media, Admin, Profile and Messages. Both screens scroll sideways on a phone.</figcaption></figure>
+
+<figure aria-label="Navigation model before and after">
+<div class="ba">
+<div><h4>Networks 1.0: organised like a website</h4>
+<div class="box">Global navigation</div>
+<div class="box">Deeply nested sections</div>
+<div class="box hot" style="border-color:#c2410c;background:transparent">Management actions mixed into discovery</div>
+<div class="box dim">Community discovery buried</div></div>
+<div><h4>Networks 2.0: organised around communities</h4>
+<div class="box">Discover and search with clear hierarchy</div>
+<div class="box hot">Community with contextual tabs</div>
+<div class="row"><div class="box hot">Join</div><div class="box hot">Share</div><div class="box hot">Manage</div></div>
+<div class="box dim" style="margin-top:8px">Admin in its own labeled area</div></div>
+</div>
+<figcaption>Redrawn from my information architecture work. Conceptual, not a production screen.</figcaption>
+</figure>
+
+<div class="out"><h3>Outcome</h3>
+<ul><li>Networks 2.0 became the production experience for healthcare professionals in 50+ countries.</li>
+<li>Navigation hierarchy clarified, with fewer “where do I go next?” moments.</li>
+<li>One consistent interaction model across community, media and admin experiences.</li>
+<li>Shipped incrementally, and left a base that made a 3.0 vision possible without a rebuild. The 3.0 concepts are unreleased and not shown here.</li></ul></div>
+<p class="refl">The highest-leverage work wasn’t visual polish. It was restructuring information architecture so discovery, participation and administration stopped competing.</p>
+</div></section>
+
+<section class="case" id="system"><div class="wrap">
+<h2>A token-driven design system, built from nothing</h2>
+<p class="lede">Components had drifted, spacing and colour were hardcoded, and every feature added design debt. I built the foundation that design and engineering could both trust.</p>
+<dl class="meta">
+<div><dt>My role</dt><dd>Architecture, foundations, component library, documentation, design QA</dd></div>
+<div><dt>Scale</dt><dd>75+ production components in Figma using Variables</dd></div>
+<div><dt>Foundations</dt><dd>Nunito type system and an 8-point spacing grid</dd></div>
+</dl>
+
+<figure aria-label="Token architecture layers">
+<div class="layers">
+<div class="layer"><b>Primitive foundations</b><span>Raw values: colour, spacing, radius, typography</span></div>
+<div class="layer"><b>Semantic tokens</b><span>Meaning mapped to primitives: action, surface, text, border, feedback</span></div>
+<div class="layer"><b>UI primitives</b><span>Buttons, inputs, tags, toggles</span></div>
+<div class="layer"><b>Composite components</b><span>Cards, tables, forms, navigation patterns</span></div>
+<div class="layer"><b>Feature experiences</b><span>Screens assembled from the library, not drawn by hand</span></div>
+<div class="layer"><b>Production</b><span>Engineering consumes the same names and values</span></div>
+</div>
+<figcaption>The Figma Variables library holds four collections: colour (73 variables), primitives (19), typography (14) and spacing (14).</figcaption>
+</figure>
+
+<h3>Try it: change one primitive</h3>
+<p>This is the point of the architecture. Components never reference a raw colour, so changing one primitive updates every state of every component that uses it.</p>
+<figure class="demo" id="demo" aria-label="Interactive token demo">
+<div class="ctl"><label for="hue">Primitive blue hue</label><input id="hue" type="range" min="0" max="360" value="205"><button class="btn o" id="reset" type="button">Reset</button></div>
+<div class="mx">
+<span></span><span>Default</span><span>Hover</span><span>Active</span><span>Disabled</span>
+<span>Primary</span><button class="btn p" type="button">Save</button><button class="btn p h" type="button">Save</button><button class="btn p a" type="button">Save</button><button class="btn p d" type="button" disabled>Save</button>
+<span>Outline</span><button class="btn o" type="button">Save</button><button class="btn o h" type="button">Save</button><button class="btn o a" type="button">Save</button><button class="btn o d" type="button" disabled>Save</button>
+<span>Ghost</span><button class="btn g" type="button">Save</button><button class="btn g h" type="button">Save</button><button class="btn g a" type="button">Save</button><button class="btn g d" type="button" disabled>Save</button>
+</div>
+<figcaption>A simplified rebuild of the button matrix. The real component also has Link and Danger types, three sizes, an icon swap, a show-icon boolean and an editable label, using Auto Layout with hug sizing.</figcaption>
+</figure>
+
+<div class="grid2">
+<div class="decision"><h3>Property-first components</h3><p><em>Decision:</em> expose type, size, state, icon and label as component properties instead of multiplying variants.</p><p><em>Why:</em> designers customise instances without detaching them, so the system stays intact as the product grows.</p></div>
+<div class="decision"><h3>Governance as part of the system</h3><p><em>Decision:</em> a naming convention (category, component, variant, state), a variable registry, and a rule that patterns start from system components.</p><p><em>Why:</em> a library only stays reliable if the rules for extending it are written down.</p></div>
+<div class="decision"><h3>Design QA in the delivery loop</h3><p><em>Decision:</em> review token usage, spacing, typography and interaction behaviour in production, not only in Figma.</p><p><em>Why:</em> drift happens at implementation, so that is where the system has to be checked.</p></div>
+</div>
+
+<div class="out"><h3>Outcome</h3>
+<ul><li>One visual language across the platform, and a library of 75+ production components.</li>
+<li>Hardcoded values replaced by semantic tokens, with less duplicated UI and less design debt.</li>
+<li>A shared vocabulary between design and engineering, and simpler design QA.</li>
+<li>Design QA led across 150+ release cycles, validating production against design intent before deployment.</li></ul></div>
+<p class="refl">A design system isn’t a collection of components. It’s product infrastructure.</p>
+</div></section>
+
+<section class="case" id="lms"><div class="wrap">
+<h2>Courses: designing a learning platform from scratch</h2>
+<p class="lede">The community could collaborate, but it had no structured way to teach, assess or track medical education. I designed the whole learning system inside Networks.</p>
+<dl class="meta">
+<div><dt>My role</dt><dd>Sole product designer: strategy, architecture, UX, UI, functional specifications</dd></div>
+<div><dt>Personas</dt><dd>Learners, course creators, presenters, administrators</dd></div>
+<div><dt>Goal</dt><dd>Feel native to Networks, and scale to hundreds of courses</dd></div>
+</dl>
+
+<figure aria-label="Learner journey">
+<div class="chips" role="list">
+<span class="chip" role="listitem">Discover</span><span class="arr" aria-hidden="true">→</span>
+<span class="chip" role="listitem">Course details</span><span class="arr" aria-hidden="true">→</span>
+<span class="chip" role="listitem">Enroll</span><span class="arr" aria-hidden="true">→</span>
+<span class="chip" role="listitem">Learning workspace</span><span class="arr" aria-hidden="true">→</span>
+<span class="chip" role="listitem">Assessments</span><span class="arr" aria-hidden="true">→</span>
+<span class="chip" role="listitem">Progress</span><span class="arr" aria-hidden="true">→</span>
+<span class="chip" role="listitem">Completion</span>
+</div>
+<figcaption>The learner journey. Every step has a counterpart for the people who build and run the course.</figcaption>
+</figure>
+
+<p class="tag" style="margin-top:30px">Course page</p>
+<figure aria-label="Course page, recreated"><div class="shot" role="img" aria-label="Course page with objectives, presenters, curriculum, announcements and enrollment">
+<div class="n2h"><span class="lg">Networks</span><span class="tb">Home</span><span class="tb sel">Courses</span><span class="tb">Media</span><span class="tb">Messages</span><span class="sp"></span><span class="dot"></span><span class="usr"><i></i>Alex Morgan</span></div>
+<div class="lmh"><div><span class="chp">Available in 3 networks</span><div class="big">Foundations of Care Coordination</div><p>Build a shared understanding of how teams plan, communicate and hand over care across settings.</p><div class="pres"><span><i></i><span>Dr. Maya Chen<small>Presenter</small></span></span><span><i></i><span>Dr. Luis Ortega<small>Presenter</small></span></span></div></div>
+<div class="enr"><b>Self-paced</b><div>4 modules, 12 lessons</div><div>Quizzes and a certificate on completion</div><span class="eb">Enroll</span></div></div>
+<div class="lmb"><div><h6>What you’ll learn</h6><ul class="ob"><li>Map a patient’s care journey across teams</li><li>Run a clear, structured handover</li><li>Use shared checklists to reduce gaps</li></ul>
+<h6>Curriculum</h6><div class="mod"><span>Module 1: The care team</span><small>3 lessons</small></div><div class="mod"><span>Module 2: Communication</span><small>3 lessons, quiz</small></div><div class="mod"><span>Module 3: Handovers</span><small>3 lessons</small></div><div class="mod"><span>Module 4: Putting it together</span><small>3 lessons, final quiz</small></div></div>
+<div><h6>Announcements</h6><div class="ann"><b>Live Q&amp;A added</b><small>Next week</small></div><div class="ann"><b>New resource in Module 2</b><small>This week</small></div></div></div></div>
+<figcaption>Recreated with a fictional course. It gives learners the context they need before they enroll: objectives, presenters, curriculum and announcements.</figcaption></figure>
+
+<p class="tag">Learning workspace</p>
+<figure aria-label="Learning workspace, recreated"><div class="shot" role="img" aria-label="Learning workspace with module navigation, lesson video, resources and progress">
+<div class="wkt"><span>Foundations of Care Coordination</span><span class="pbar"><i></i></span><span style="font-weight:500;font-size:10px">42% complete</span></div>
+<div class="wk"><div class="side"><h6>Module 2: Communication</h6>
+<div class="ls done">✓ Why handovers fail</div><div class="ls done">✓ Speaking the same language</div><div class="ls cur">▶ Structured updates</div><div class="ls">○ Module quiz</div>
+<h6 style="margin-top:12px">Module 3: Handovers</h6><div class="ls">○ Locked until Module 2 is done</div></div>
+<div class="main"><div class="vid2"><b></b></div>
+<div class="tabs"><span class="sel">Overview</span><span>Resources</span><span>Notes</span></div>
+<div class="res"><span>Structured update template (PDF)</span><span>Download</span></div><div class="res"><span>Lesson slides</span><span>View</span></div>
+<div class="res" style="border:0;padding:6px 0"><span class="mini2">‹ Previous</span><span style="font-weight:800;color:#00508f">Next lesson ›</span></div></div></div></div>
+<figcaption>A focused workspace: module navigation on the left, the lesson in the centre, resources underneath and progress always visible.</figcaption></figure>
+
+<p class="tag">Quiz result</p>
+<figure aria-label="Quiz result summary, recreated"><div class="qr"><svg viewBox="0 0 60 60" width="72" height="72" aria-hidden="true"><circle cx="30" cy="30" r="24" fill="none" stroke="#dbe4f1" stroke-width="7"/><circle cx="30" cy="30" r="24" fill="none" stroke="#00508f" stroke-width="7" stroke-linecap="round" stroke-dasharray="128 151" transform="rotate(-90 30 30)"/><text x="30" y="35" text-anchor="middle" font-size="15" font-weight="800" fill="#0e2d52" font-family="Nunito,sans-serif">85%</text></svg>
+<div><b style="font-size:14px;color:#0e2d52">Module 2 quiz: passed</b><div class="sc">Pre-assessment <b>55%</b> to post-assessment <b>85%</b></div><div class="sc">Review each answer, with feedback on the ones you missed.</div></div></div>
+<figcaption>A result summary with fictional scores. Learners see how they did, how far they’ve come, and where to review.</figcaption></figure>
+
+<figure aria-label="What each persona can do">
+<table>
+<thead><tr><th>Persona</th><th>What I designed for them</th></tr></thead>
+<tbody>
+<tr><td>Learner</td><td>Global and network-scoped discovery, course pages, enrollment, a distraction-free workspace for video, PDF and slides, quizzes with review and feedback, progress and completion</td></tr>
+<tr><td>Course creator</td><td>Course setup, curriculum builder, module and lesson authoring, media management, presenter management, publishing, visibility and availability</td></tr>
+<tr><td>Administrator</td><td>Cross-network availability, privacy and security, analytics, permissions, announcements, course lifecycle</td></tr>
+</tbody></table>
+<figcaption>The quiz engine supports course, module and lesson quizzes, plus pre- and post-assessments with multiple question types. Analytics cover progress, completion, quiz performance, learning outcomes and engagement.</figcaption>
+</figure>
+
+<div class="grid2">
+<div class="decision"><h3>A system, not a set of screens</h3><p><em>Decision:</em> define permissions, learning paths, assessments and visibility rules as configurable building blocks.</p><p><em>Why:</em> different programmes teach differently, and one rigid model would have forced workarounds.</p></div>
+<div class="decision"><h3>Context before commitment</h3><p><em>Decision:</em> course pages show objectives, presenters, curriculum and announcements before enrollment.</p><p><em>Why:</em> learners can decide with confidence, and creators set expectations clearly.</p></div>
+<div class="decision"><h3>Specifications as a deliverable</h3><p><em>Decision:</em> write functional specifications covering journeys, business rules, permissions, validation, edge cases and constraints.</p><p><em>Why:</em> design intent has to survive beyond Figma, and these documents became the reference for engineering and QA.</p></div>
+</div>
+
+<div class="out"><h3>Outcome</h3>
+<ul><li>A complete learning lifecycle inside Networks: discovery, authoring, assessment, analytics and administration.</li>
+<li>A reusable educational foundation for future programmes and features.</li>
+<li>Less ambiguity in development, because the specifications served as the shared source of truth.</li></ul></div>
+<p class="refl">Educational products are systems. Designing one meant thinking like a product architect, and documenting it with the same rigour as the interface.</p>
+</div></section>
+
+<section class="case" id="more"><div class="wrap">
+<h2>More work: where data, safety and craft meet</h2>
+<p class="lede">City-scale data, clinical data where precision matters, a health app built to feel good in the hand, and the delivery engine behind a global product.</p>
+
+<h3 class="sub">A city’s data, turned into one decision surface</h3>
+<p class="tag">Ahmedabad Smart City program</p>
+<dl class="meta">
+<div><dt>My role</dt><dd>UX design of the control module</dd></div>
+<div><dt>User</dt><dd>The Municipal Commissioner, who uses it today</dd></div>
+<div><dt>Challenge</dt><dd>Data points mapped across many city domains</dd></div>
+</dl>
+<p>A leader can’t act on fifty dashboards. The module maps data points across the city’s domains and rolls them up into one macro picture, so the decision-maker sees what matters first and can go deeper only when they need to.</p>
+<figure aria-label="Control module concept">
+<svg viewBox="0 0 560 300" role="img" aria-label="Six city domains feeding one macro view" style="width:100%;min-width:480px;height:auto">
+<g stroke="var(--brand)" stroke-width="1.6" fill="none" opacity=".55"><path d="M280 150L110 52M280 150L280 34M280 150L450 52M280 150L110 248M280 150L280 266M280 150L450 248"/></g>
+<circle cx="280" cy="150" r="64" style="fill:var(--brand)"/><text x="280" y="146" text-anchor="middle" style="fill:var(--brand-ink);font:800 15px Nunito,sans-serif">Macro view</text><text x="280" y="166" text-anchor="middle" style="fill:var(--brand-ink);font:600 12px Nunito,sans-serif">decide here</text>
+<g style="fill:var(--soft);stroke:var(--brand)" stroke-width="1.5"><rect x="50" y="30" width="120" height="44" rx="12"/><rect x="220" y="12" width="120" height="44" rx="12"/><rect x="390" y="30" width="120" height="44" rx="12"/><rect x="50" y="226" width="120" height="44" rx="12"/><rect x="220" y="244" width="120" height="44" rx="12"/><rect x="390" y="226" width="120" height="44" rx="12"/></g>
+<g text-anchor="middle" style="fill:var(--ink);font:700 13px Nunito,sans-serif"><text x="110" y="57">Mobility</text><text x="280" y="39">Water</text><text x="450" y="57">Waste</text><text x="110" y="253">Safety</text><text x="280" y="271">Energy</text><text x="450" y="253">Health</text></g>
+</svg>
+<figcaption>Concept diagram with illustrative domain names. The real module is in active use, so it isn’t shown.</figcaption></figure>
+<div class="out"><h3>Outcome</h3><ul><li>In active use today by the Municipal Commissioner of Ahmedabad.</li></ul></div>
+
+<h3 class="sub">The small standard under every trial form</h3>
+<p class="tag">Patient Center, pediatric oncology clinical trials</p>
+<dl class="meta">
+<div><dt>My role</dt><dd>Led the design of the standardized Unit System</dd></div>
+<div><dt>Context</dt><dd>Clinical trial platform across 280+ research sites</dd></div>
+<div><dt>Stakes</dt><dd>Critical trial data, where an unclear unit is a real risk</dd></div>
+</dl>
+<p>Dose, weight, volume, time: clinical forms are full of numbers that mean nothing without their unit. I designed one standard system for units that sits under every form, so the same clarity shows up wherever data is entered.</p>
+<figure aria-label="Unit system concept" class="grid2" style="align-items:center">
+<div class="uf" aria-hidden="true">
+<div class="lbl">Dose</div>
+<div class="fld"><span>12.5</span><span class="unit">mg ▾</span></div>
+<ul class="menu"><li class="on">mg</li><li>mcg</li><li>mL</li><li>units</li></ul>
+</div>
+<div>
+<div class="box hot">Standardized Unit System</div>
+<div class="row" style="margin:8px 0"><div class="box" style="flex:1">Standard forms</div><div class="box" style="flex:1">Dynamic forms</div></div>
+<div class="box dim">Pediatric oncology clinical trial data</div>
+</div>
+<figcaption style="grid-column:1/-1">Left: a redrawn unit field with fictional data. Right: where the system sits. No production screens are shown.</figcaption></figure>
+<div class="out"><h3>Outcome</h3><ul><li>The Unit System became the backbone of the platform’s dynamic and standard forms.</li></ul></div>
+
+<h3 class="sub">A health app that feels good in the hand</h3>
+<p class="tag">Type 1 diabetes reversal app</p>
+<dl class="meta">
+<div><dt>My role</dt><dd>Owned the UX from requirements to post-QA iteration</dd></div>
+<div><dt>Tools</dt><dd>Adobe XD</dd></div>
+<div><dt>Design language</dt><dd>Neumorphism</dd></div>
+</dl>
+<p>I ran the whole process: requirements, developer coordination, wireframes, a fully functional prototype, and iteration after QA. The visual language is neumorphic, with soft, raised and pressed surfaces that make controls feel physical.</p>
+<figure aria-label="Recreated app screens">
+<div class="phs">
+
+<div class="ph" role="img" aria-label="Landing screen: Reverse your diabetes">
+<div class="st"><span>9:45</span><span>▲ ◢ ▮</span></div>
+<div style="text-align:right;font-weight:900;font-size:17px;color:#1f56a5"><span style="display:inline-block;width:15px;height:15px;border-radius:50%;border:4px solid #1aa7e0;border-right-color:#8cc63f;vertical-align:-2px;margin-right:2px"></span>!sugar</div>
+<div class="r" style="margin-top:14px;text-align:center;padding:14px 10px;border:1.5px solid #3b82d6">
+<svg viewBox="0 0 150 130" width="150" height="130" aria-hidden="true"><path d="M85 6C85 6 40 52 40 88a45 45 0 0 0 90 0C130 52 85 6 85 6Z" fill="#ef5350"/><path d="M66 40c-10 16-14 26-14 38" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"/><circle cx="74" cy="84" r="3" fill="#222"/><circle cx="98" cy="84" r="3" fill="#222"/><path d="M80 94q5-4 10 0" stroke="#222" stroke-width="2" fill="none"/><circle cx="66" cy="92" r="5" fill="#f48fb1" opacity=".7"/><circle cx="106" cy="92" r="5" fill="#f48fb1" opacity=".7"/><rect x="6" y="58" width="52" height="60" rx="14" fill="#1aa7e0"/><rect x="13" y="66" width="38" height="24" rx="5" fill="#1c1c28"/><text x="32" y="84" text-anchor="middle" fill="#fff" font-size="15" font-weight="800" font-family="Nunito,sans-serif">127</text></svg>
+<div style="font-weight:800;color:#222">126+</div><div style="color:#1aa7e0;font-weight:700">Diabetes</div></div>
+<div class="cta" style="margin-top:20px;font-size:17px">Reverse Your Diabetes<br>Become Healthy Effectively</div>
+<div style="margin-top:12px"><div class="ln"></div><div class="ln"></div><div class="ln" style="width:70%"></div></div>
+<div class="rowb" style="margin-top:34px"><div class="cta">Start the<br>Journey NOW</div><div style="font-size:46px;font-weight:900;color:#1f56a5">›</div></div>
+</div>
+
+<div class="ph" role="img" aria-label="Home screen with vitals, calorie intake, food and activity logging">
+<div class="st"><span>9:45</span><span>▲ ◢ ▮</span></div>
+<div class="r rowb"><b>Hi, Alex,</b><span style="width:20px;height:20px;border-radius:50%;background:#9db4d8"></span></div>
+<div class="g2" style="margin-top:10px">
+<div class="r"><small>Heart Rate</small><b style="color:#e53935">80 bpm</b></div>
+<div class="r"><small>Oxygen</small><b style="color:#e53935">98 percent</b></div>
+<div class="r"><small>Blood Pressure</small><b style="color:#e53935">120/80 mmHg</b></div>
+<div class="r"><small>Blood Glucose</small><b style="color:#e53935">95 mg/dL</b></div></div>
+<div class="r rowb" style="margin-top:10px"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="none" stroke="#cfd6e8" stroke-width="6"/><circle cx="20" cy="20" r="15" fill="none" stroke="#4a6fa5" stroke-width="6" stroke-dasharray="50 94" stroke-linecap="round" transform="rotate(-90 20 20)"/></svg><div style="flex:1"><b>Calorie Intake</b><small>800 Kcal out of 1,500 Kcal</small></div></div>
+<h5>Vital Snapshot</h5>
+<div class="g4"><div class="mini">Heart<br>80</div><div class="mini">Sugar<br>95</div><div class="mini pr" style="box-shadow:inset 2px 2px 4px #c6cce0,inset -2px -2px 4px #fff">BP<br>120/80</div><div class="mini">SpO2<br>98</div></div>
+<div class="r" style="margin-top:9px"><small style="margin-bottom:2px"><b>Blood Pressure</b></small>
+<svg viewBox="0 0 200 56" width="100%" aria-hidden="true"><path d="M4 22C30 14 36 40 60 36S96 12 118 24 150 44 170 28 188 16 196 20" fill="none" stroke="#3b6fc4" stroke-width="1.8"/><path d="M4 38C30 30 40 50 62 46S98 26 122 38 152 52 172 42 190 34 196 36" fill="none" stroke="#7aa2e0" stroke-width="1.4"/></svg></div>
+<h5>Food Logging</h5>
+<div class="r rowb"><span>Breakfast Logged</span><span class="mini">Log Meal</span></div>
+<h5>Activities Logging</h5>
+<div class="r rowb"><span>Jogging Logged</span><span class="mini">Log Activity</span></div>
+</div>
+
+<div class="ph" role="img" aria-label="Meal tracking screen with calorie summary and today's meals">
+<div class="st"><span>9:45</span><span>▲ ◢ ▮</span></div>
+<div class="rowb"><b>‹ 11, Sept, 2021 ›</b><span class="mini">Meal Reminder</span></div>
+<div class="rowb" style="margin-top:10px"><span class="r" style="flex:1;text-align:center"><b>My Meals</b></span><span style="flex:1;text-align:center;color:#6b7794">Analysis</span></div>
+<div class="r g4" style="margin-top:10px;padding:8px 4px"><div><small>Goal</small><b>1500</b></div><div><small>Eaten</small><b>255</b></div><div><small>Burned</small><b>0</b></div><div><small>Left</small><b>1245</b></div></div>
+<h5>Today’s Meals</h5>
+<div class="r"><div class="rowb"><b>Breakfast</b><small>255 Cal</small></div>
+<div class="rowb pr" style="margin-top:7px"><span style="display:flex;gap:7px;align-items:center"><i style="width:22px;height:22px;border-radius:50%;background:#e0a15a"></i><span><b>Aloo Paratha</b><small>143 Cal</small></span></span><small>09:30</small></div>
+<div class="rowb pr" style="margin-top:7px"><span style="display:flex;gap:7px;align-items:center"><i style="width:22px;height:22px;border-radius:50%;background:#c58a5a"></i><span><b>Tea with Milk &amp; Sugar</b><small>60 Cal</small></span></span><small>09:30</small></div></div>
+<div class="r rowb" style="margin-top:9px"><b>Morning Snack</b><small>0 of 226 Cal</small></div>
+<div class="r rowb" style="margin-top:9px"><b>Lunch</b><small>0 of 510 Cal</small></div>
+<div class="r rowb" style="margin-top:9px"><b>Evening Snack</b><small>0 of 226 Cal</small></div>
+</div>
+
+</div>
+<figcaption>Three screens (landing, home, meal tracking) recreated in HTML and CSS from my Adobe XD designs, in the app’s neumorphic language. The name and values are fictional. Scroll sideways on small screens.</figcaption></figure>
+<figure aria-label="Neumorphic style sampler">
+<div class="neu">
+<div class="nrow"><div class="raise"><b>Raised</b><small>resting control</small></div><div class="press"><b>Pressed</b><small>active control</small></div>
+<div class="raise ring"><svg viewBox="0 0 60 60" width="64" height="64" aria-hidden="true"><circle cx="30" cy="30" r="24" fill="none" stroke="#cfd6e2" stroke-width="7"/><circle cx="30" cy="30" r="24" fill="none" stroke="#4a6fa5" stroke-width="7" stroke-linecap="round" stroke-dasharray="110 151" transform="rotate(-90 30 30)"/></svg><small>progress ring</small></div>
+<div class="raise"><span class="tog"><i></i></span><small>toggle</small></div></div>
+</div>
+<figcaption>A style sampler in the app’s neumorphic language, with no real screens.</figcaption></figure>
+<figure aria-label="Process"><div class="chips"><span class="chip">Requirements</span><span class="arr" aria-hidden="true">→</span><span class="chip">Wireframes</span><span class="arr" aria-hidden="true">→</span><span class="chip">Functional prototype</span><span class="arr" aria-hidden="true">→</span><span class="chip">Dev coordination</span><span class="arr" aria-hidden="true">→</span><span class="chip">Iteration after QA</span></div><figcaption>The process I owned end to end.</figcaption></figure>
+
+<h3 class="sub">Keeping a global product shipping</h3>
+<p class="tag">Project lead, Networks at Resonance</p>
+<p>A product used in 50+ countries only works if every release is understood, tested and explained. I led that loop, and then built the documentation around it.</p>
+<figure aria-label="Release loop"><div class="chips"><span class="chip">Roadmap</span><span class="arr" aria-hidden="true">→</span><span class="chip">Design</span><span class="arr" aria-hidden="true">→</span><span class="chip">Dev coordination</span><span class="arr" aria-hidden="true">→</span><span class="chip">QA and bug triage</span><span class="arr" aria-hidden="true">→</span><span class="chip">Release</span><span class="arr" aria-hidden="true">↺</span><strong>150+ cycles</strong></div><figcaption>The release loop I oversaw, with design, QA and developer coordination across stakeholders.</figcaption></figure>
+<div class="grid2">
+<div class="decision"><h3>Project lead</h3><p>I oversaw design, QA and developer coordination across 150+ release cycles, triaged bugs, managed conversations between stakeholders, and took an active part in roadmap planning.</p></div>
+<div class="decision"><h3>Resonance Knowledgebase</h3><p>For Patient Center and Networks I recorded software tutorials, edited them professionally, and spearheaded the Knowledgebase.</p></div>
+<div class="decision"><h3>Safebase</h3><p>I audited and managed Safebase for Resonance periodically throughout my tenure.</p></div>
+</div>
+</div></section>
+
+<section class="case" id="mindnest"><div class="wrap">
+<h2>MindNest: testing how far AI can speed up design without lowering the bar</h2>
+<p class="lede">A self-initiated concept app for expecting and new mothers. I used it as an experiment: how much can AI speed up a designer when the designer keeps every product decision?</p>
+<dl class="meta">
+<div><dt>My role</dt><dd>Lead product designer, working solo</dd></div>
+<div><dt>Scope</dt><dd>Strategy, design system and a published prototype</dd></div>
+<div><dt>Tools</dt><dd>Figma, Figma Make, ChatGPT, Gemini</dd></div>
+<div><dt>Status</dt><dd>Concept project, not yet tested with users</dd></div>
+</dl>
+<h3>The problem</h3>
+<p>Pregnancy and early motherhood scatter people across apps, websites, healthcare providers and online communities. The goal was a calm, single place that earns trust first, then personalises.</p>
+
+<h3>The experiment</h3>
+<p>I gave myself one rule: the quality bar doesn’t move. So I set the strategy and the design system first, used AI to generate and iterate inside them, and reviewed every iteration before it counted. What matters is what I kept in my own hands.</p>
+<div class="grid2" style="margin-top:22px">
+<div class="decision"><h3>Build trust before asking</h3><p><em>Decision:</em> make the welcome and account steps reassuring before requesting any personal detail.</p><p><em>Why:</em> people share more when they feel safe, and the app depends on that information.</p></div>
+<div class="decision"><h3>One decision at a time</h3><p><em>Decision:</em> use progressive disclosure with generous spacing across baby age, goals and preferences.</p><p><em>Why:</em> a tired new parent shouldn’t face a long form.</p></div>
+<div class="decision"><h3>Show value before asking for commitment</h3><p><em>Decision:</em> generate a personalised wellness plan straight after onboarding.</p><p><em>Why:</em> it proves the questions were worth answering.</p></div>
+<div class="decision"><h3>Today first</h3><p><em>Decision:</em> a home dashboard centred on today’s recommendations, progress and actions, not every feature.</p><p><em>Why:</em> wellness apps often drown people in options.</p></div>
+</div>
+
+<figure aria-label="MindNest screens, recreated"><div class="mns">
+
+<div class="mm sp" role="img" aria-label="MindNest splash screen: your calm sanctuary">
+<div class="isl"></div><div class="stt"><span>9:41</span><span class="tg2"></span></div>
+<div class="ctr"><div class="ico"><svg viewBox="0 0 60 60" width="46" height="46" aria-hidden="true"><ellipse cx="30" cy="40" rx="16" ry="5" fill="#fff" opacity=".85"/><path d="M30 14c4 6 4 14 0 20-4-6-4-14 0-20Z" fill="#fff" opacity=".9"/><path d="M20 22c5 3 7 9 6 14-5-2-7-8-6-14ZM40 22c-5 3-7 9-6 14 5-2 7-8 6-14Z" fill="#fff" opacity=".6"/><path d="M30 6l1.6 3.4 3.7.5-2.7 2.6.7 3.7-3.3-1.8-3.3 1.8.7-3.7-2.7-2.6 3.7-.5Z" fill="#fff"/></svg></div><div class="nm">MindNest</div><div class="sb">YOUR CALM SANCTUARY</div></div>
+<div class="dts"><i class="on"></i><i></i><i></i></div></div>
+
+<div class="mm wl" role="img" aria-label="Welcome screen: a moment of calm, just for you">
+<div class="isl"></div><div class="stt"><span>9:41</span><span class="tg2"></span></div>
+<div class="chipf" style="right:14px;top:66px"><span class="ci" style="background:#ece8ff;color:#7c5cfc">☾</span>Sleep better</div>
+<svg viewBox="0 0 220 150" width="100%" style="margin-top:40px" aria-hidden="true"><ellipse cx="108" cy="116" rx="92" ry="22" fill="#e8e1fb"/><ellipse cx="108" cy="130" rx="34" ry="7" fill="#dcd2f7"/><circle cx="52" cy="62" r="40" fill="#f8dfe6"/><circle cx="160" cy="46" r="34" fill="#e9e5fa"/><circle cx="170" cy="30" r="17" fill="#f7efe8"/><circle cx="160" cy="36" r="13" fill="#f5cfdb" opacity=".7"/><circle cx="104" cy="72" r="17" fill="#f6cdd8"/><path d="M82 92c8-8 34-8 44 0l-6 22H88Z" fill="#c4b3f5"/><path d="M82 94c-12 4-16 10-14 18M126 94c12 4 16 10 14 18" stroke="#c4b3f5" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="68" cy="112" r="5" fill="#f4b9c8"/><circle cx="140" cy="112" r="5" fill="#f4b9c8"/><path d="M38 30c4 4 5 10 3 15-4-4-5-9-3-15Z" fill="#cfc0f6"/></svg>
+<div class="chipf" style="left:12px;margin-top:-6px"><span class="ci" style="background:#fbdde5;color:#e0607e">♡</span>Feel more joy</div>
+<div class="hd" style="margin-top:14px">A moment of calm, <b>just for you</b></div>
+<p class="bp">MindNest helps busy moms find peace through guided meditation, mindfulness, and music made for your unique journey.</p>
+<div class="cta2">Get Started &nbsp;›</div><div class="fn">Free for 7 days · No credit card required</div>
+<div class="dts dk"><i class="on w"></i><i></i><i></i><i></i></div></div>
+
+<div class="mm wy" role="img" aria-label="Why MindNest: everything you need to flourish">
+<div class="isl"></div><div class="stt"><span>9:41</span><span class="tg2"></span></div>
+<div class="why">✦ Why MindNest</div>
+<div class="hd" style="font-size:19px;margin:8px 0 10px">Everything you need to <b>flourish</b></div>
+<div class="fc"><i style="background:#ece8ff;color:#7c5cfc">❋</i><div><b>Mindful Presence</b><span>Daily practices designed around a mother’s schedule. Even 5 minutes transforms your day.</span></div></div>
+<div class="fc"><i style="background:#fde8ea;color:#e0607e">♪</i><div><b>Personalized Music</b><span>Adaptive instrumental soundscapes that match your mood and help you recover and recharge.</span></div></div>
+<div class="fc"><i style="background:#e2f5ea;color:#3fae7a">≋</i><div><b>Guided Meditation</b><span>Expert-led sessions from 5 to 30 minutes, crafted specifically for maternal wellbeing.</span></div></div>
+<div class="fc"><i style="background:#fdf5d8;color:#d9a520">☆</i><div><b>Progress Insights</b><span>Gentle tracking of your wellbeing journey, celebrating small wins along the way.</span></div></div>
+<div class="cta2" style="margin-top:8px">See How It Works &nbsp;›</div>
+<div class="dts dk"><i></i><i class="on w"></i><i></i><i></i></div></div>
+
+</div>
+<figcaption>The splash, welcome and “Why MindNest” screens, recreated in HTML and CSS from my Figma Make prototype. Open the live version below to use the real thing.</figcaption></figure>
+
+<h3>Who did what</h3>
+<figure aria-label="Division of work"><div class="sp2">
+<div><h4>AI sped up</h4><ul><li>Product exploration and UX refinement (ChatGPT, Gemini)</li><li>Prompt optimisation and documentation</li><li>Interface generation (Figma Make)</li><li>Rapid prototype builds</li></ul></div>
+<div><h4>I decided</h4><ul><li>Product strategy and principles</li><li>The onboarding journey and its order</li><li>The design system: palette, type, 8pt spacing, components, states</li><li>What to keep or cut in every iteration</li><li>Design QA before publishing</li></ul></div></div>
+<figcaption>I set the strategy and the system first, then used AI to move faster inside them. Every iteration was reviewed against the product vision.</figcaption></figure>
+
+<div class="launch"><p><strong>Try the interactive prototype.</strong> A published, fully navigable version of MindNest, built in Figma Make.</p><a href="https://chop-riff-27655548.figma.site/" target="_blank" rel="noopener noreferrer">Open the prototype</a></div>
+
+<div class="out"><h3>Outcome</h3><ul><li>A complete, fully navigable mobile prototype, published and ready to try.</li><li>Strategy, experience architecture, an interactive user journey, high-fidelity UI, a design system and a published prototype.</li><li>A repeatable way to use AI: strategy first, a system second, rapid iteration third, and QA at the end.</li></ul></div>
+<p class="note"><strong>What this isn’t:</strong> MindNest is a concept, so it has no user testing and no usage data. If I took it further, I’d test the onboarding with expecting and new mothers first, and measure completion, drop-off and whether the plan feels relevant.</p>
+<p class="refl">AI works best inside a structured design process. It frees me to spend more time deciding and less time repeating production work.</p>
+</div></section>
+
+<section class="case" id="career"><div class="wrap">
+<h2>Career milestones</h2>
+<p class="lede">Seven years across healthcare products, from clinic appointments to global research platforms.</p>
+<ol class="tl">
+<li><h3>UX Engineer and Product Designer, Resonance</h3><p class="when">Remote, 2022 to present</p>
+<ul>
+<li>Owned the Networks 1.0 to 2.0 redesign for 5,000+ healthcare professionals across 50+ countries (<a href="#networks">case study</a>).</li>
+<li>Built the token-driven design system with 75+ components (<a href="#system">case study</a>).</li>
+<li>Designed the Courses learning platform from scratch (<a href="#lms">case study</a>).</li>
+<li>Designed community and member management, media resources, announcements, direct messaging, and Zoom meeting scheduling with attendance tracking.</li>
+<li>Project lead on Networks: oversaw design, QA and dev coordination across 150+ release cycles, triaged bugs, managed conversations across stakeholders and took an active part in roadmap planning. Also wrote the Beamer release updates for the global user base.</li>
+<li>Recorded and professionally edited software tutorials for Patient Center and Networks, and spearheaded the Resonance Knowledgebase.</li>
+<li>Audited and managed Safebase for Resonance, periodically, throughout my tenure.</li>
+</ul></li>
+<li><h3>Patient Center, clinical research platform at Resonance</h3><p class="when">Clinical trial management, deployed across 280+ research sites</p>
+<ul>
+<li>Led the design of the standardized Unit System, which became the backbone of the dynamic and standard forms that manage critical pediatric oncology clinical trial data.</li>
+<li>Redesigned standard and dynamic clinical-trial forms for consistent data entry and clearer research workflows.</li>
+<li>Designed operational dashboards that surface trial metrics for clinical operations teams.</li>
+<li>Coordinated weekly releases for four years and turned recurring support feedback into product improvements.</li>
+</ul></li>
+<li><h3>Product Designer, MobiHealth</h3><p class="when">2020 to 2022</p>
+<ul>
+<li>Designed appointment management and a pediatric vaccination calendar for doctors, patients and receptionists, plus workflows for patient-specific immunization schedules.</li>
+<li>Designed the UX for a Type 1 diabetes reversal app in Adobe XD, in a neumorphic design language. I owned requirements collection, dev coordination, wireframes through a fully functional prototype, and iteration after QA.</li>
+<li>Smart City Initiative: designed the UX of a control module for the Ahmedabad Smart City program, in use today by the Municipal Commissioner.</li>
+</ul></li>
+<li><h3>BBA, Indus University</h3><p class="when">University topper and gold medallist</p></li>
+</ol>
+</div></section>
+
+<section class="case" id="about"><div class="wrap">
+<h2>How I work</h2>
+<div class="grid2">
+<div class="decision"><h3>Structure before surface</h3><p>I fix information architecture and interaction models first, because polish can’t rescue a confusing structure.</p></div>
+<div class="decision"><h3>Design for the live product</h3><p>I work inside permissions, legacy behaviour and engineering limits, and ship in increments that compound.</p></div>
+<div class="decision"><h3>Own the handoff</h3><p>I specify states, rules and edge cases, then check production against the intent, so what ships matches what I designed.</p></div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><p><strong>Want the full walkthrough?</strong> I can present the real files, flows and specifications live in an interview.</p>
+<p>Reach me at <a href="mailto:sanskarrao@zohomail.in">sanskarrao@zohomail.in</a>.</p></div></footer>
+
+<script>
+(function(){var d=document.getElementById('demo'),h=document.getElementById('hue'),r=document.getElementById('reset');
+function set(v){d.style.setProperty('--p500','hsl('+v+' 90% 47%)')}
+h.addEventListener('input',function(){set(h.value)});
+r.addEventListener('click',function(){h.value=205;d.style.removeProperty('--p500')});
+})();
+</script>
+</body>
+</html>
